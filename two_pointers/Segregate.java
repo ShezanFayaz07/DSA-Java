@@ -3,7 +3,7 @@
 
 class SegregateSolution {
 
-    void segregate0and1(int[] arr) {
+    public void segregate0and1(int[] arr) {
         int i = 0;
         int j = arr.length - 1;
         while (i < j) {
